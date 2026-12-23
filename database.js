@@ -1,0 +1,13 @@
+const {DatabaseSync}=require('node:sqlite'),fs=require('fs');
+const DATA=require('path').resolve(process.env.DATA_DIR||'data');fs.mkdirSync(DATA,{recursive:true});
+const db=new DatabaseSync(DATA+'/db.sqlite');
+db.exec(`CREATE TABLE IF NOT EXISTS plans(id INTEGER PRIMARY KEY,name TEXT,daily INTEGER,price TEXT);
+CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY,email TEXT UNIQUE,pw TEXT,admin INTEGER DEFAULT 0,active INTEGER DEFAULT 1,plan INTEGER DEFAULT 1,expires INTEGER);
+CREATE TABLE IF NOT EXISTS jobs(id TEXT PRIMARY KEY,user INTEGER,name TEXT,bundle TEXT,cert TEXT,status TEXT,progress INTEGER,msg TEXT,token TEXT,created INTEGER);
+CREATE TABLE IF NOT EXISTS settings(k TEXT PRIMARY KEY,v TEXT);
+INSERT OR IGNORE INTO plans VALUES(1,'مجانية',3,'0')`);
+const all=(s,...a)=>db.prepare(s).all(...a),get=(s,...a)=>db.prepare(s).get(...a),run=(s,...a)=>db.prepare(s).run(...a);
+const DEFAULTS={site_name:'وقّعها',telegram:'https://t.me/',max_mb:'500',keep_hours:'24',signing:'1',registration:'1',allow_bundle:'1'};
+for(const [k,v] of Object.entries(DEFAULTS))run('INSERT OR IGNORE INTO settings VALUES(?,?)',k,v);
+const cfg=()=>Object.fromEntries(all('SELECT * FROM settings').map(r=>[r.k,r.v]));
+module.exports={DATA,all,get,run,cfg,DEFAULTS};

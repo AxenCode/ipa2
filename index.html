@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>توقيع IPA</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-page="index">
+<div class="wrap">
+<nav class="g" id="nav"></nav>
+<main>
+<header class="top"><svg class="hero" viewBox="0 0 360 260" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><defs><linearGradient id="m" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset="1" stop-color="#6b717c"/></linearGradient></defs>
+<circle cx="180" cy="130" r="112" stroke="#ffffff14"/><circle cx="180" cy="130" r="82" stroke="#ffffff22" stroke-dasharray="3 9"/>
+<rect x="122" y="14" width="116" height="232" rx="26" fill="#15171b" stroke="url(#m)" stroke-width="3"/><rect x="158" y="24" width="44" height="12" rx="6" fill="#000" stroke="none"/>
+<rect x="150" y="62" width="60" height="60" rx="16" fill="url(#m)" stroke="none"/><path d="M165 101l15-26 15 26M170 93h20" stroke="#15171b" stroke-width="4"/>
+<path d="M145 146h70M158 160h44" stroke="#4a4f58" stroke-width="5"/><path d="M146 204c14-24 22-22 18-6s8 8 16-4 4 14 30 2" stroke="#fff" stroke-width="3"/>
+<g transform="translate(248 168)"><circle r="34" fill="url(#m)" stroke="none"/><path d="M-14 0l10 10 19-20" stroke="#111" stroke-width="6"/></g>
+<g transform="translate(70 76)"><rect x="-30" y="-36" width="60" height="72" rx="12" fill="#ffffff12" stroke="#ffffff44"/><circle cy="-6" r="11"/><path d="M-7 3l-4 20 11-7 11 7-4-20"/></g></svg><h1>توقيع IPA</h1><p>وقّع أي تطبيق بشهاداتك الخاصة في أربع خطوات.</p><a class="b p" href="#sign">ابدأ التوقيع</a></header>
+<form id="sign">
+<div class="g step"><div class="sh"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="32" height="32" rx="9"/><path d="M24 32V17m-7 7l7-7 7 7"/></svg><div><h3>1. ملف التطبيق IPA</h3><small>اختره من جهازك أو من الملفات</small></div></div><input type="file" name="ipa" accept=".ipa" required></div><div class="g step"><div class="sh"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="24" cy="19" r="11"/><path d="M18 28l-3 14 9-5 9 5-3-14m-11-9l4 4 7-8"/></svg><div><h3>2. الشهادة P12</h3><small>شهادة المطوّر الخاصة بك</small></div></div><input type="file" name="p12" accept=".p12" required></div><div class="g step"><div class="sh"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 6h16l10 10v26H12zM28 6v10h10M18 26h14M18 33h10"/></svg><div><h3>3. ملف Provisioning Profile</h3><small>الملف المطابق لشهادتك</small></div></div><input type="file" name="profile" accept=".mobileprovision" required></div><div class="g step"><div class="sh"><svg class="ic" viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="10" y="21" width="28" height="21" rx="6"/><path d="M16 21v-6a8 8 0 0116 0v6M24 29v5"/></svg><div><h3>4. كلمة مرور الشهادة</h3><small>لا تُحفظ في قاعدة البيانات</small></div></div><input type="password" name="password"></div>
+<div class="g"><label><input type="checkbox" id="chg"> تغيير Bundle ID</label><input name="bundle" id="bundle" dir="ltr" placeholder="com.example.app" disabled></div>
+<button class="p big">وقّع الآن</button>
+</form>
+<div id="out"></div>
+<p class="note">وقّع فقط التطبيقات التي تملك حق استخدامها.</p>
+</main>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

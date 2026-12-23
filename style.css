@@ -1,0 +1,12 @@
+*{box-sizing:border-box}body{margin:0;font:16px/1.7 -apple-system,'Geeza Pro',sans-serif;color:#eef0f3;background:radial-gradient(circle at 80% 0,#3a3e46,#0c0d0f 55%) fixed #0c0d0f}
+.wrap{max-width:720px;margin:auto;padding:14px}.g{background:#ffffff0d;border:1px solid #ffffff1f;border-radius:22px;backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px);box-shadow:0 18px 40px #0008;padding:18px;margin-bottom:14px;overflow-wrap:anywhere}
+nav{display:flex;justify-content:space-around}a{color:#fff}nav a{text-decoration:none;font-size:14px;text-align:center}h1{font-size:44px;margin:16px 0 0}
+input:not([type=checkbox]),select{width:100%;font:inherit;color:inherit;background:#0006;border:1px solid #ffffff26;border-radius:14px;padding:11px;margin:6px 0}
+button,.b{font:inherit;border:0;border-radius:99px;padding:9px 20px;background:#ffffff1f;color:#fff;cursor:pointer;display:inline-block;text-decoration:none;margin:4px 0}.p{background:linear-gradient(#fff,#c9cdd4);color:#111}.big{width:100%;padding:16px;font-size:20px}button:disabled{opacity:.5}
+progress{width:100%;accent-color:#fff}.row{border-top:1px solid #ffffff1a;padding:10px 0}
+
+/* الرسومات */
+.top{text-align:center;padding:8px 0 24px}.hero{width:100%;max-width:420px;color:#eef0f3;filter:drop-shadow(0 24px 30px #000a)}
+.sh{display:flex;gap:14px;align-items:center;margin-bottom:8px}.sh h3{margin:0}.sh small,.note{color:#aeb3bd}
+.ic{width:54px;height:54px;flex:none;padding:9px;border-radius:16px;background:linear-gradient(145deg,#ffffff26,#ffffff08);border:1px solid #ffffff2b}
+.step:focus-within{border-color:#ffffff80}
